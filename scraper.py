@@ -79,6 +79,6 @@ def scrape_books(url):
             url = None
 
         if url:
-            time.sleep(1)
+            time.sleep(0.2)
 
     return all_books
